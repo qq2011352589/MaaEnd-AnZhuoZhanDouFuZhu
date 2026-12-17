@@ -11,6 +11,8 @@
             "controller": [
                 // TODO: CloudWeb 尚未实机验证，验证通过后取消注释
                 // "CloudWeb",
+                "ADB",
+                "CloudADB",
                 "Linux-Gamescope",
                 "Linux-ScreenCast",
                 "Linux-Wlroots",
@@ -36,6 +38,14 @@
     ],
     "option": {
         "SklandMap": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.SklandMap.label",
             "description": "$option.SklandMap.description",
@@ -67,6 +77,14 @@
             "default_case": "No"
         },
         "SklandMapOpacity": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "input",
             "label": "$option.WindowOpacity.label",
             "inputs": [
@@ -88,6 +106,14 @@
             }
         },
         "VideoBrowser": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.VideoBrowser.label",
             "description": "$option.VideoBrowser.description",
@@ -120,6 +146,14 @@
             "default_case": "No"
         },
         "VideoBrowserURL": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "input",
             "label": "$option.VideoBrowserURL.label",
             "inputs": [
@@ -139,6 +173,14 @@
             }
         },
         "VideoBrowserOpacity": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "input",
             "label": "$option.WindowOpacity.label",
             "inputs": [
@@ -160,6 +202,14 @@
             }
         },
         "AutoSkip": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoSkip.label",
             "cases": [
@@ -187,6 +237,14 @@
             ]
         },
         "AutoSkipAll": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoSkipAll.label",
             "description": "$option.AutoSkipAll.description",
@@ -210,6 +268,14 @@
             ]
         },
         "AutoSkipChoose": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoSkipChoose.label",
             "description": "$option.AutoSkipChoose.description",
@@ -233,6 +299,14 @@
             ]
         },
         "AutoSkipNext": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoSkipNext.label",
             "description": "$option.AutoSkipNext.description",
@@ -256,6 +330,14 @@
             ]
         },
         "AutoCloseInteraction": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoCloseInteraction.label",
             "description": "$option.AutoCloseInteraction.description",
@@ -316,6 +398,14 @@
             "default_case": "No"
         },
         "EnableTutorialGuide": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.EnableTutorialGuide.label",
             "description": "$option.EnableTutorialGuide.description",
@@ -346,6 +436,14 @@
             "default_case": "No"
         },
         "EnableTutorialBook": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.EnableTutorialBook.label",
             "description": "$option.EnableTutorialBook.description",
@@ -376,6 +474,14 @@
             "default_case": "Yes"
         },
         "EnableClickAnywhere": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.EnableClickAnywhere.label",
             "description": "$option.EnableClickAnywhere.description",
@@ -400,6 +506,14 @@
             "default_case": "Yes"
         },
         "EnableCloseSpecialPanel": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.EnableCloseSpecialPanel.label",
             "description": "$option.EnableCloseSpecialPanel.description",
@@ -1085,6 +1199,14 @@
             "default_case": "Yes"
         },
         "AutoPick": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoPick.label",
             "cases": [
@@ -1113,6 +1235,14 @@
             ]
         },
         "QuickTeleport": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.QuickTeleport.label",
             "description": "$option.QuickTeleport.description",
@@ -1142,6 +1272,14 @@
             ]
         },
         "AutoPuzzleSolving": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoPuzzleSolving.label",
             "description": "$option.AutoPuzzleSolving.description",
@@ -1166,6 +1304,14 @@
             ]
         },
         "AutoAeroSalvage": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoAeroSalvage.label",
             "description": "$option.AutoAeroSalvage.description",
@@ -1219,6 +1365,14 @@
             "default_case": "AutoTaskIntervalNormal"
         },
         "AutoZipline": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoZipline.label",
             "description": "$option.AutoZipline.description",
@@ -1242,6 +1396,14 @@
             ]
         },
         "AutoPat": {
+            "controller": [
+                "Linux-Gamescope",
+                "Linux-ScreenCast",
+                "Linux-Wlroots",
+                "MacOS-Background",
+                "MacOS-Front",
+                "Win32-Front"
+            ],
             "type": "switch",
             "label": "$option.AutoPat.label",
             "description": "$option.AutoPat.description",
